@@ -1,0 +1,140 @@
+* {
+	box-sizing: border-box;
+}
+
+#wrapper {
+	width: 80%;
+	background-color: #231814;
+	margin-right: auto;
+	margin-left: auto;
+	min-width: 900px;
+	max-width: 1280px;
+	box-shadow: 5px 0px 5px #000000;
+	padding-left: 0;
+}
+
+body {
+	background-color: #FCEBB6;
+	background-image: url(../images/fadedroad50.jpg);
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	background-size: cover;
+	color: #221811;
+	font-family: Tahoma, Arial, sans-serif;
+}
+
+header {
+	padding: 5px 0;
+	color: #231814;
+	background-color: #d2b48c;
+	background-image: url(../images/coffeelogo.jpg);
+	background-repeat: no-repeat;
+	padding-left: 240px;
+}
+
+header a {text-decoration: none;}
+header a:link {color: #231814;}
+header a:visited {color: #231814;}
+header a:hover {color: #fef6c2;}
+
+/*Heading styles*/
+h1 {font-size: 3em;}
+
+h2 {color: #8c3826;}
+
+h3, dt {color: #8c3826;}
+
+h4 {
+	background-color: #d2b48c;
+	font-size: 1.2em;
+	padding-left: .5em;
+	padding-bottom: .25em;
+	text-transform: uppercase;
+	border-bottom: 1px solid #221811;
+	clear: left;
+}
+
+/*main*/
+main {
+	padding: 0 0em 2em 0em;
+	display: block;
+	margin-left: 200px;
+	background-color: #fef6c2;
+	overflow: auto;	
+}
+
+main h2, h3, h4, p, dl, ul, div {
+	padding-left: 3em;
+	padding-right: 2em;
+}
+
+.details {
+	padding: 0 20%;
+	overflow: auto;
+}
+
+.floatleft {
+	float: left;
+	padding-right: 2em;
+	padding-bottom: 2em;
+}
+
+.onethird {
+	float: left;
+	width: 33%;
+}
+
+img {padding: 0 10px;}
+
+/*Hero styles*/
+#homehero {
+	height: 300px;
+	background-image: url(../images/hero.jpg);
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+}
+
+#heromugs {
+	height: 300px;
+	background-image: url(../images/hero.jpg);
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+}
+	
+#heroguitar {
+	height: 300px;
+	background-image: url(../images/hero.jpg);
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+}
+
+nav {
+	font-weight: bold;
+	text-align: center;
+	font-size: 1.5em;
+	padding-top: 5px;
+	padding-bottom: 5px;
+	float: left;
+	width: 200px;
+}
+
+nav a {text-decoration: none;}
+
+nav a:link {color: #fef6c2;}
+nav a:visited {color: #d3b48c}
+nav a:hover {color: #cc9933;}
+
+nav ul {
+	list-style-type: none;
+	padding-left: 0;
+}
+
+footer {
+	background-color: #d2b48c;
+	font-size: .6em;
+	font-style: italic;
+	text-align: center;
+	padding: 1em;
+	border-top: 2px solid #8c3826
+}
+
